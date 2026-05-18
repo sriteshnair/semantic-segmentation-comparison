@@ -2,10 +2,8 @@
 import torch
 import os
 
-# salines
-#BASE_PATH = "/matieres/5MMVORF/03-dataset"
 # dancers
-BASE_PATH = "/matieres/5MMVORF/04-dataset"
+BASE_PATH = "/dataset"
 IMAGES_PATH = os.path.join(BASE_PATH, "images")
 MASKS_PATH = os.path.join(BASE_PATH, "masks")
 
